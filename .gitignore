@@ -1,0 +1,7 @@
+# Project exclude paths
+/NeoForge 1.21.1/.gradle/
+/NeoForge 1.21.1/build/
+/NeoForge 1.21.1/build/classes/java/main/
+/NeoForge 26.1/.gradle/
+/NeoForge 26.1/build/
+/NeoForge 26.1/build/classes/java/main/
